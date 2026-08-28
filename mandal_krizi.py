@@ -23,7 +23,7 @@ KURUM = "T.C. Balkonlararası İlişkiler Genel Müdürlüğü"
 # EK-17: Bu satır boş değildir. Boşluk da bir karardır.
 GIZLI_EK = (
     "U8SxbsSxciDDp2l6bWVrIGtvbGF5LCBpbnNhbiDDp2l6bWVrIHpvcmR1ci4g"
-    "S8O8w6fDvGsgZcWfyXlhIGvDvMOnw7xrIGRldmxldGxlcmUgZMO2bsO8xZ91ci4="
+    "S8O8w6fDvGsgZcWfeWEgYsO8ecO8ayBkZXZsZXRsZXJlIGTDtm7DvMWfw7xyLg=="
 )
 
 RENKLER = ["kırmızı", "mavi", "yeşil", "soluk pembe", "idari gri", "gece mavisi"]
